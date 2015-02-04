@@ -1,11 +1,19 @@
-* sisäänkirjautuminen
-* uloskirjautuminen
-* sivuston tiedot
-* kirjan tietojen näyttäminen
+**Paksummalla tekstillä olevat kohdat on jo tehty**
+
+* rekisteröityminen pois päältä
+* some-rekisteröinti pois päältä
+* **sisäänkirjautuminen**
+* **uloskirjautuminen**
+* **sivuston tiedot**
+* **kirjan tietojen näyttäminen**
+* **kirjailijan kirjat listattuna**
 * kirjan lisäys
 * kirjan tietojen päivitys 
-* kirjailijan lisäys
+* kirjailijan lisäys (https://github.com/janimattiellonen/munkirjat-v4/issues/4)
 * kirjailijan tietojen lisäys
+* tietojen muokkauslinkit kohteen näkymäsivulle, jos kirjautunut
+    * kirjanäkymä
+    * kirjailijanäkymä
 * lukemattomat kirjat
 * pikahaku (molemmat tulokset samalle sivulle, samalla hakusanalla)
     * kirjat
