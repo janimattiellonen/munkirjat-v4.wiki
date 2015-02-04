@@ -7,10 +7,10 @@
 * **sivuston tiedot**
 * **kirjan tietojen näyttäminen**
 * **kirjailijan kirjat listattuna**
-* kirjan lisäys
-* kirjan tietojen päivitys 
+* kirjan lisäys (https://github.com/janimattiellonen/munkirjat-v4/issues/5)
+* kirjan tietojen päivitys (tarkista jos sama ongelma tällä sivulla)
 * kirjailijan lisäys (https://github.com/janimattiellonen/munkirjat-v4/issues/4)
-* kirjailijan tietojen lisäys
+* kirjailijan tietojen lisäys (tarkista jos sama ongelma tällä sivulla)
 * tietojen muokkauslinkit kohteen näkymäsivulle, jos kirjautunut
     * kirjanäkymä
     * kirjailijanäkymä
