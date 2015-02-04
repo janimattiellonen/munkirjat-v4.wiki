@@ -1,7 +1,7 @@
 **Paksummalla tekstillä olevat kohdat on jo tehty**
 
-* rekisteröityminen pois päältä
-* some-rekisteröinti pois päältä
+* **rekisteröityminen pois päältä**
+* **some-rekisteröinti pois päältä**
 * **sisäänkirjautuminen**
 * **uloskirjautuminen**
 * **sivuston tiedot**
