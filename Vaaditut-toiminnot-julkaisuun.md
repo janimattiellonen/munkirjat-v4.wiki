@@ -15,9 +15,6 @@
         * kirjailijoiden lkm
         * hitain lukuaika (päivien lkm)
         * nopein lukuaika (päivien lkm)
-* kirjan tietojen näyttäminen
-* kirjan lisäys
-* kirjan tietojen päivitys
         * kaikkien kirjojen lukemiseen vaadittu aika (arvio)
         * keskimääräinen lukuaika
         * kirjojen keskihinta
@@ -25,6 +22,8 @@
         * sivujen lkm
         * luettujen sivujen lkm
         * kirjojen lkm
-        
+* kirjan tietojen näyttäminen
+* kirjan lisäys
+* kirjan tietojen päivitys 
   
   
