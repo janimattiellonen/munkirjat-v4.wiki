@@ -1,7 +1,9 @@
 * sisäänkirjautuminen
 * uloskirjautuminen
 * sivuston tiedot
-* etusivu
+* kirjan tietojen näyttäminen
+* kirjan lisäys
+* kirjan tietojen päivitys * etusivu
     * luetaan juuri nyt 
     * viimeksi luettu kirja
     * viimeksi lisätyt kirjat
@@ -22,8 +24,6 @@
         * sivujen lkm
         * luettujen sivujen lkm
         * kirjojen lkm
-* kirjan tietojen näyttäminen
-* kirjan lisäys
-* kirjan tietojen päivitys 
+
   
   
