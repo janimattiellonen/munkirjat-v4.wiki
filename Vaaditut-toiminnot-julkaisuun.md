@@ -3,7 +3,8 @@
 * sivuston tiedot
 * kirjan tietojen näyttäminen
 * kirjan lisäys
-* kirjan tietojen päivitys * etusivu
+* kirjan tietojen päivitys 
+* etusivu
     * luetaan juuri nyt 
     * viimeksi luettu kirja
     * viimeksi lisätyt kirjat
