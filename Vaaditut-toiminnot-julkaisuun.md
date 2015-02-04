@@ -4,6 +4,12 @@
 * kirjan tietojen näyttäminen
 * kirjan lisäys
 * kirjan tietojen päivitys 
+* kirjailijan lisäys
+* kirjailijan tietojen lisäys
+* lukemattomat kirjat
+* pikahaku (molemmat tulokset samalle sivulle, samalla hakusanalla)
+    * kirjat
+    * kirjailijat
 * etusivu
     * luetaan juuri nyt 
     * viimeksi luettu kirja
