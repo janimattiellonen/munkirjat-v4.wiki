@@ -11,8 +11,8 @@
 * **kirjailijan kirjat listattuna**
 * **kirjan lisäys** 
 * **kirjan tietojen päivitys**
-* kirjailijan lisäys (https://github.com/janimattiellonen/munkirjat-v4/issues/4)
-* kirjailijan tietojen lisäys (tarkista jos sama ongelma tällä sivulla)
+* **kirjailijan lisäys**
+* **kirjailijan tietojen päivitys**
 * tietojen muokkauslinkit kohteen näkymäsivulle, jos kirjautunut
     * kirjanäkymä
     * kirjailijanäkymä
