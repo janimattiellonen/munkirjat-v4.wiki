@@ -7,13 +7,14 @@
 * **sivuston tiedot**
 * **kirjan tietojen näyttäminen**
 * **kirjailijan kirjat listattuna**
-* kirjan lisäys (https://github.com/janimattiellonen/munkirjat-v4/issues/5)
-* kirjan tietojen päivitys (tarkista jos sama ongelma tällä sivulla)
+* **kirjan lisäys** 
+* **kirjan tietojen päivitys **
 * kirjailijan lisäys (https://github.com/janimattiellonen/munkirjat-v4/issues/4)
 * kirjailijan tietojen lisäys (tarkista jos sama ongelma tällä sivulla)
 * tietojen muokkauslinkit kohteen näkymäsivulle, jos kirjautunut
     * kirjanäkymä
     * kirjailijanäkymä
+* kirjaluettelo
 * lukemattomat kirjat
 * pikahaku (molemmat tulokset samalle sivulle, samalla hakusanalla)
     * kirjat
