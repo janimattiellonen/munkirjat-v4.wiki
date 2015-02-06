@@ -1,3 +1,5 @@
+## Vaaditut toiminnot julkaisua varten
+
 **Paksummalla tekstillä olevat kohdat on jo tehty**
 
 * **rekisteröityminen pois päältä**
@@ -19,7 +21,7 @@
 * pikahaku (molemmat tulokset samalle sivulle, samalla hakusanalla)
     * kirjat
     * kirjailijat
-* etusivu
+* **etusivu**
     * **luetaan juuri nyt** 
     * **viimeksi luettu kirja**
     * **viimeksi lisätyt kirjat**
@@ -39,5 +41,9 @@
         * **luettujen sivujen lkm**
         * **kirjojen lkm**
 
-  
+## Seuraavassa vaiheessa
+
+* laajennettu haku 
+    * kieli
+    * luettu / ei luettu  
   
