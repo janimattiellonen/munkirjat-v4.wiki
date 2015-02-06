@@ -13,9 +13,9 @@
 * **kirjan tietojen päivitys**
 * **kirjailijan lisäys**
 * **kirjailijan tietojen päivitys**
-* tietojen muokkauslinkit kohteen näkymäsivulle, jos kirjautunut
-    * kirjanäkymä
-    * kirjailijanäkymä
+* **tietojen muokkauslinkit kohteen näkymäsivulle, jos kirjautunut**
+    * **kirjanäkymä**
+    * **kirjailijanäkymä**
 * kirjaluettelo
 * lukemattomat kirjat
 * pikahaku (molemmat tulokset samalle sivulle, samalla hakusanalla)
