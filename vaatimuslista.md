@@ -18,6 +18,7 @@
     * **kirjailijanäkymä**
 * kirjaluettelo
 * lukemattomat kirjat
+* kirjailijaluettelo
 * pikahaku (molemmat tulokset samalle sivulle, samalla hakusanalla)
     * kirjat
     * kirjailijat
