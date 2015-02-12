@@ -16,12 +16,9 @@
 * **tietojen muokkauslinkit kohteen näkymäsivulle, jos kirjautunut**
     * **kirjanäkymä**
     * **kirjailijanäkymä**
-* kirjaluettelo
-* lukemattomat kirjat
-* kirjailijaluettelo
-* pikahaku (molemmat tulokset samalle sivulle, samalla hakusanalla)
-    * kirjat
-    * kirjailijat
+* **kirjaluettelo**
+* **lukemattomat kirjat**
+* **kirjailijaluettelo**
 * **etusivu**
     * **luetaan juuri nyt** 
     * **viimeksi luettu kirja**
@@ -44,6 +41,9 @@
 
 ## Seuraavassa vaiheessa
 
+* pikahaku (molemmat tulokset samalle sivulle, samalla hakusanalla)
+    * kirjat
+    * kirjailijat
 * laajennettu haku 
     * kieli
     * luettu / ei luettu  
